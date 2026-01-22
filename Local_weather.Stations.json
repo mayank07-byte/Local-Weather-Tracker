@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "69078ce7323659c51d02f980"
+  },
+  "station_id": 1,
+  "name": "North Point",
+  "city": "Ranchi"
+},
+{
+  "_id": {
+    "$oid": "69078ce7323659c51d02f981"
+  },
+  "station_id": 2,
+  "name": "Riverbank",
+  "city": "Patna"
+},
+{
+  "_id": {
+    "$oid": "69078ce7323659c51d02f982"
+  },
+  "station_id": 3,
+  "name": "Greenfield",
+  "city": "Jamshedpur"
+}]
